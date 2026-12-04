@@ -1,0 +1,12 @@
+.venv/
+venv/
+*.csv
+*.xlsx
+*.parquet
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+*.log
+.DS_Store
+.dist/
